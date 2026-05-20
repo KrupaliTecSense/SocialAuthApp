@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "908631530881",
+    "project_id": "mysocialauthapp-c7bbd",
+    "storage_bucket": "mysocialauthapp-c7bbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:908631530881:android:cdb30922468a4f90cddc80",
+        "android_client_info": {
+          "package_name": "com.socialauthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmTqIaLAJO8TBlRU4SUbujLfmk7tD_P8I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

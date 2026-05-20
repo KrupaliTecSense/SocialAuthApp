@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">SocialAuthApp</string>
+    <string name="fb_app_id">1687610932257896</string>
+    <string name="fb_client_token">93427b83accf389a2fb01e7f86f86774</string>
 </resources>
